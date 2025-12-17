@@ -1,5 +1,12 @@
-# typst-letter-pro
-A template for creating business letters following the DIN 5008 standard.
+# letter-ultra
+A template for creating business letters and invoices following the DIN 5008 standard based on Sematre's [typst-letter-pro](https://github.com/Sematre/typst-letter-pro).
+
+## Differences to typst-letter-pro
+
+This template is based on the excellent [typst-letter-pro](https://github.com/Sematre/typst-letter-pro) by Sematre. letter-ultra (pun intended) is a partial rewrite with the aim to:
+
+- Methods and parameters are documented using the doc-comment format defined by [Tidy 0.4 or above](https://github.com/Mc-Zen/tidy).
+- 
 
 ## Overview
 typst-letter-pro provides a convenient and professional way to generate business letters
@@ -21,7 +28,7 @@ Text source: [Musterbrief Widerspruch gegen Einkommensteuerbescheid](https://web
 
 ### Code
 ```typst
-#import "@preview/letter-pro:3.0.0": letter-simple
+#import "@preview/letter-ultra:1.0.0": letter-simple
 
 #set text(lang: "de")
 
