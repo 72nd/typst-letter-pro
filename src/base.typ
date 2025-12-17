@@ -215,9 +215,11 @@
   /// ```example
   /// (
   ///   ([Your Ref], [23-42]),
-  ///   ([Hello], [World]),
+  ///   ([Payment Terms], [30 Das]),
   /// )
   /// ```
+  ///
+  /// array | none
   reference-signs: none,
   /// Defines the format of the page numbers.
   /// - `auto`: Automatically determines the document language and chooses an appropriate translation.
@@ -259,6 +261,8 @@
     margin: margin,
 
     background: {
+      background
+
       if folding-marks {
         _folding-marks(format)
       }
