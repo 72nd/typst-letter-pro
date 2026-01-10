@@ -191,8 +191,8 @@
   items,
 ) = {
   set text(size: 9pt)
-  table(
-    stroke: none,
+  grid(
+    inset: 1.8mm,
     columns: 2,
     ..for item in items {
       (
@@ -414,6 +414,31 @@
   if "auto_stamp" in sys.inputs {
     stamp = sys.inputs.auto_stamp
   }
+
+  // FORMATTING
+  set list(marker: ([--], [•], [‣]))
+
+  show figure.where(kind: table): set block(breakable: true)
+
+  let header_top = stroke(1.0pt)
+  let header_bottom = stroke(1.0pt)
+  let content_top = stroke(0.5pt)
+  set table(
+    stroke: (_, y) => (
+      left: { 0pt },
+      right: { 0pt },
+      // First row --- Second row -- third to last row.
+      top: if y < 1 { header_top } else if y == 1 { none } else { content_top },
+      // First row -- Last row
+      bottom: if y < 1 { header_bottom } else { stroke(1.0pt) },
+    ),
+    align: auto,
+    inset: 5.4pt,
+  )
+  show table.cell.where(y: 0): strong
+
+  // show heading.where(level: 1): it => underline(it)
+  show heading.where(level: 1): set text(size: 11pt, weight: "medium")
 
   letter-generic(
     format: format,
