@@ -6,21 +6,27 @@ A template for creating business letters and invoices following the DIN 5008 sta
 This template is based on the excellent [typst-letter-pro](https://github.com/Sematre/typst-letter-pro) by Sematre. letter-ultra (pun intended) is a partial rewrite with the aim to:
 
 - Methods and parameters are documented using the doc-comment format defined by [Tidy 0.4 or above](https://github.com/Mc-Zen/tidy).
-- 
+- The embedding of A4 online stamps by Deutsche Poste is now supported without any external tooling.
+- Refactoring the codebase into a more modular structure.
+- Simple letter now provides the option to place a logo in the top left corner.
+- Simple letter: Like the `reference-signs` option, the `information-box` now also accepts an array of tuples. These get rendered automatically.
+- Simple letter: Headings of level 1 are now emphasized by an underline.
+- Simple letter: Tables have some default styling to make them more readable.
+
 
 ## Overview
-typst-letter-pro provides a convenient and professional way to generate business letters
+
+typst-letter-ultra provides a convenient and professional way to generate business letters
 with a standardized layout. The template follows the guidelines specified in the
 DIN 5008 standard, ensuring that your letters adhere to the commonly accepted business
 communication practices.
 
-The goal of typst-letter-pro is to simplify the process of creating business letters
+The goal of typst-letter-ultra is to simplify the process of creating business letters
 while maintaining a clean and professional appearance. It offers predefined sections
 for the sender and recipient information, subject, date, header, footer and more.
 
-## [Documentation](https://raw.githubusercontent.com/wiki/Sematre/typst-letter-pro/documentation-v3.0.0.pdf)
-
 ## Example
+
 Text source: [Musterbrief Widerspruch gegen Einkommensteuerbescheid](https://web.archive.org/web/20230927152049/https://www.deutschepost.de/de/b/briefvorlagen/beschwerden.html#Einspruch)
 
 ### Preview ([PDF version](https://raw.githubusercontent.com/wiki/Sematre/typst-letter-pro/simple_letter.pdf))
